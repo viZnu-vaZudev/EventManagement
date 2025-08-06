@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build .NET Backend",
+      "type": "shell",
+      "command": "dotnet build EventManagement.sln",
+      "group": "build",
+      "problemMatcher": ["$msCompile"]
+    },
+    {
+      "label": "Run .NET API",
+      "type": "shell",
+      "command": "dotnet run --project EventManagement.API/EventManagement.API.csproj",
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Build Angular Frontend",
+      "type": "shell",
+      "command": "cd EventManagement-frontend && npm install && npx ng build user-app && npx ng build admin-app",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Serve user-app",
+      "type": "shell",
+      "command": "cd EventManagement-frontend && npx ng serve user-app",
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Serve admin-app",
+      "type": "shell",
+      "command": "cd EventManagement-frontend && npx ng serve admin-app",
+      "group": "test",
+      "problemMatcher": []
+    }
+  ]
+}

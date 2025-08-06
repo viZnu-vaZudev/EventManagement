@@ -1,0 +1,3 @@
+<!-- Use this file to provide workspace-specific custom instructions to Copilot. For more details, visit https://code.visualstudio.com/docs/copilot/copilot-customization#_use-a-githubcopilotinstructionsmd-file -->
+
+This workspace contains a .NET Core Web API backend and an Angular workspace with two apps (user-app, admin-app) for a sports & activity booking platform. Follow clean architecture, use EF Core with SQLite, JWT authentication, and role-based authorization. Scaffold all required models, services, repositories, and controllers. Frontend should be modern, responsive, and include a video background landing page in user-app.
